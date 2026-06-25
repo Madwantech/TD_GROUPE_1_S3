@@ -1,0 +1,21 @@
+date,product,category,quantity,unit_price,amount,customer_id,region,payment_method
+2026-01-05,Riz 25kg,Alimentation,2,180000,360000,C001,Conakry,Mobile Money
+2026-01-05,Huile 5L,Alimentation,3,75000,225000,C002,Kindia,Especes
+2026-01-06,Ciment 50kg,Construction,10,95000,950000,C003,Conakry,Virement
+2026-01-06,Savon,Hygiene,,2500,,C004,Boke,Mobile Money
+2026-01-07,Riz 25kg,Alimentation,1,180000,180000,C005,,Especes
+2026-01-07,Telephone,Electronique,1,1200000,1200000,C006,Conakry,Mobile Money
+2026-01-08,Huile 5L,Alimentation,4,75000,300000,C007,Labe,Especes
+2026-01-08,Ciment 50kg,Construction,20,95000,1900000,C008,Kankan,Virement
+2026-01-09,Sucre 50kg,Alimentation,2,320000,640000,,Conakry,Mobile Money
+2026-01-09,Savon,Hygiene,12,2500,30000,C010,Kindia,Especes
+2026-01-10,Telephone,Electronique,2,1200000,2400000,C011,Conakry,Mobile Money
+2026-01-10,Riz 25kg,Alimentation,5,180000,900000,C012,Boke,
+2026-01-11,Huile 5L,Alimentation,,75000,,C013,Labe,Especes
+2026-01-11,Ciment 50kg,Construction,15,95000,1425000,C014,Conakry,Virement
+2026-01-12,Sucre 50kg,Alimentation,3,320000,960000,C015,Kankan,Mobile Money
+2026-01-12,Savon,Hygiene,8,2500,20000,C016,Kindia,Especes
+2026-01-13,Telephone,Electronique,1,1200000,1200000,C017,Conakry,Mobile Money
+2026-01-13,Riz 25kg,Alimentation,2,180000,360000,C018,,Especes
+2026-01-14,Huile 5L,Alimentation,6,75000,450000,C019,Boke,Virement
+2026-01-14,Sucre 50kg,Alimentation,4,320000,1280000,C020,Conakry,Mobile Money

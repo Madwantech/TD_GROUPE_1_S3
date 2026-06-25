@@ -1,0 +1,15 @@
+date_vente,produit,categorie,quantite,prix_unitaire,montant,id_client,region,mode_paiement
+2026-01-05,Riz 25kg,Alimentation,2.0,180000,360000.0,C001,Conakry,Mobile Money
+2026-01-05,Huile 5L,Alimentation,3.0,75000,225000.0,C002,Kindia,Especes
+2026-01-06,Ciment 50kg,Construction,10.0,95000,950000.0,C003,Conakry,Virement
+2026-01-07,Telephone,Electronique,1.0,1200000,1200000.0,C006,Conakry,Mobile Money
+2026-01-08,Huile 5L,Alimentation,4.0,75000,300000.0,C007,Labe,Especes
+2026-01-08,Ciment 50kg,Construction,20.0,95000,1900000.0,C008,Kankan,Virement
+2026-01-09,Savon,Hygiene,12.0,2500,30000.0,C010,Kindia,Especes
+2026-01-10,Telephone,Electronique,2.0,1200000,2400000.0,C011,Conakry,Mobile Money
+2026-01-11,Ciment 50kg,Construction,15.0,95000,1425000.0,C014,Conakry,Virement
+2026-01-12,Sucre 50kg,Alimentation,3.0,320000,960000.0,C015,Kankan,Mobile Money
+2026-01-12,Savon,Hygiene,8.0,2500,20000.0,C016,Kindia,Especes
+2026-01-13,Telephone,Electronique,1.0,1200000,1200000.0,C017,Conakry,Mobile Money
+2026-01-14,Huile 5L,Alimentation,6.0,75000,450000.0,C019,Boke,Virement
+2026-01-14,Sucre 50kg,Alimentation,4.0,320000,1280000.0,C020,Conakry,Mobile Money
